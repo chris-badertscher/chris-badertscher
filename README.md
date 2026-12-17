@@ -1,19 +1,19 @@
 # Hi, I'm Chris! 👋
 
-I'm a cybersecurity graduate from Franklin University based in Ohio, with a professional background in IT support, networking, and project management.
+I'm a cybersecurity graduate from Franklin University with a professional background in electrical infrastructure, project management, IT support, and networking.
 
-I'm passionate about technology, problem-solving, and understanding how systems operate. My particular interests include digital forensics, cybercrime investigations, and using technology to protect people and organizations.
+My career interests focus on the intersection of physical infrastructure and cybersecurity, particularly Operational Technology (OT), Industrial Control Systems (ICS), and critical infrastructure protection.
 
-Outside of work, I enjoy experimenting with technology, building home servers, exploring Linux environments, and working on independent cybersecurity projects.
+I enjoy building technical labs, experimenting with hardware and software, and exploring how interconnected systems can be secured against emerging threats.
 
 ## 🎯 Professional Interests
 
+- OT/ICS Cybersecurity
+- Critical Infrastructure Protection
+- Industrial Network Security
 - Digital Forensics
-- Cybercrime Investigations
 - Incident Response
-- Network Security
-- Security Operations
-- Systems Administration
+- Cloud & Infrastructure Security
 
 ## 🎓 Education & Certifications
 
@@ -22,25 +22,35 @@ Outside of work, I enjoy experimenting with technology, building home servers, e
 
 ## 🛠️ Technical Toolkit
 
-**Operating Systems:** Windows, Linux, Ubuntu
+- **Operating Systems:** Windows, Linux, Ubuntu
+- **Networking:** TCP/IP, DNS, DHCP, VPNs
+- **Security:** Wireshark, Security Onion, WiFi Pineapple
+- **Infrastructure:** Docker, VirtualBox, Raspberry Pi
+- **Scripting:** Bash, PowerShell
+- **Professional:** Electrical Project Management, Technical Documentation, Infrastructure Coordination
 
-**Cybersecurity:** Wireshark, Security Onion, WiFi Pineapple
+## 📚 Learning Roadmap
 
-**Networking:** TCP/IP, DNS, DHCP, VPNs
+- Industrial Control Systems (ICS)
+- PLC and SCADA environments
+- Purdue Enterprise Reference Architecture
+- Industrial network segmentation
+- Industrial communication protocols
+- NIST SP 800-82
+- ISA/IEC 62443
+- CompTIA Security+
 
-**Infrastructure:** Docker, VirtualBox, Raspberry Pi
-
-**Scripting:** Bash, PowerShell
-
-## 📂 Current Projects
+## 📂 Projects
 
 - [Wireless Network Security Lab](https://github.com/chris-badertscher/wifi-security-lab)
-- Home Server & Linux Administration
-- Cybersecurity and Digital Forensics Portfolio Development
 
 ## 🚀 Career Goals
 
-I am pursuing opportunities in cybersecurity and digital forensics, with a long-term interest in digital evidence analysis and cybercrime investigations.
+My goal is to combine my electrical industry experience with my cybersecurity education to help secure industrial systems, critical infrastructure, and the technologies that support our everyday lives.
+
+## 👤 Beyond Technology
+
+Outside of my professional interests, I'm a husband, father, science fiction enthusiast, and creative writer. I enjoy learning how things work and challenging myself with new projects.
 
 ## 🤝 Connect With Me
 
